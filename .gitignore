@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+node_modules/
+dist/
+.DS_Store
+# Local environment files (keep example templates)
+.env*
+!.env.example
+!.env.*.example
+# Local databases and generated data
+*.sqlite
+*.sqlite3
+# Python / frontend build artifacts
