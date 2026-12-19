@@ -137,6 +137,18 @@ WinterCare/
 6. Add a donation listing.
 7. Return to admin and update a request status.
 
+## Priority Detection Improvements
+
+The local rules-based classifier identifies potentially urgent winter-assistance requests using keywords and phrases related to vulnerable people and severe weather conditions, including:
+- Infants, babies, elderly people, and small children
+- Homelessness and lack of shelter
+- Severe cold weather and lack of warm clothing
+- Medical needs and emergency situations
+
+Requests matching these conditions receive a **High priority suggestion** for human review. These suggestions are not final decisions and must be verified by an admin or community coordinator.
+
+Amazon Bedrock integration is optional and is not enabled in the current local demo.
+
 ## Important notes
 - The built-in classifier is a fallback, not a substitute for human assessment.
 - AI urgency labels are suggestions only. Admins must review them.
