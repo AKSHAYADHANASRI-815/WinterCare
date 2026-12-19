@@ -3,7 +3,14 @@ from typing import Tuple
 
 def local_classify(title: str, category: str, description: str) -> Tuple[str, str, str]:
     text = f"{title} {category} {description}".lower()
-    urgent_terms = ["no blanket", "homeless", "outside", "infant", "baby", "elderly", "emergency", "sick", "freezing", "no shelter"]
+    urgent_terms = [
+    "no blanket", "no blankets", "homeless", "outside",
+    "infant", "baby", "elderly", "emergency", "urgent",
+    "urgently", "sick", "freezing", "no shelter",
+    "small children", "children", "severe cold",
+    "cold weather", "no warm clothes", "without warm clothes",
+    "no winter clothes", "no food", "medical needs"
+]
     high = any(term in text for term in urgent_terms)
     priority = "High" if high else "Normal"
     reason = ("The description includes a possible vulnerability or immediate shelter/health concern. Please have a human coordinator review it."
