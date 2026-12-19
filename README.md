@@ -141,3 +141,7 @@ WinterCare/
 - The built-in classifier is a fallback, not a substitute for human assessment.
 - AI urgency labels are suggestions only. Admins must review them.
 - Do not expose the backend or admin demo account publicly without hardening it.
+
+## Architecture Diagram
+
+![WinterCare Architecture](8d327d11-436d-4f80-8c7c-bc522aa2668c.png)
